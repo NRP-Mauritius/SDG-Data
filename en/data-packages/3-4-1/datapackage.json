@@ -20,14 +20,14 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "NCD_CARDIO",
-                "NCD_CNCR",
-                "NCD_DIABTS",
-                "NCD_CRESPD",
+                "Non-communicable disease: Cardiovascular disease",
+                "Non-communicable disease: Cancer",
+                "Non-communicable disease: Diabetes",
+                "Non-communicable disease: Chronic respiratory disease",
                 ""
               ]
             },
-            "title": "COMPOSITE_BREAKDOWN"
+            "title": "Composite breakdown"
           },
           {
             "name": "Value",

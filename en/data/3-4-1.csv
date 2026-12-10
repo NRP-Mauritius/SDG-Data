@@ -14,63 +14,63 @@ Year,COMPOSITE_BREAKDOWN,Value
 2022,,615.6
 2023,,578.8
 2024,,583.3
-2010,NCD_CARDIO,203.5
-2011,NCD_CARDIO,197.4
-2012,NCD_CARDIO,186.4
-2013,NCD_CARDIO,187.9
-2014,NCD_CARDIO,196.7
-2015,NCD_CARDIO,211.7
-2016,NCD_CARDIO,222.9
-2017,NCD_CARDIO,206.0
-2018,NCD_CARDIO,239.8
-2019,NCD_CARDIO,228.6
-2020,NCD_CARDIO,238.3
-2021,NCD_CARDIO,292.7
-2022,NCD_CARDIO,285.3
-2023,NCD_CARDIO,233.1
-2024,NCD_CARDIO,247.9
-2010,NCD_CNCR,100.7
-2011,NCD_CNCR,96.3
-2012,NCD_CNCR,110.7
-2013,NCD_CNCR,119.9
-2014,NCD_CNCR,112.2
-2015,NCD_CNCR,122.3
-2016,NCD_CNCR,118.2
-2017,NCD_CNCR,130.9
-2018,NCD_CNCR,119.7
-2019,NCD_CNCR,129.2
-2020,NCD_CNCR,129.6
-2021,NCD_CNCR,122.6
-2022,NCD_CNCR,126.4
-2023,NCD_CNCR,124.3
-2024,NCD_CNCR,130.5
-2010,NCD_DIABTS,187.0
-2011,NCD_DIABTS,201.3
-2012,NCD_DIABTS,211.8
-2013,NCD_DIABTS,188.5
-2014,NCD_DIABTS,207.5
-2015,NCD_DIABTS,200.5
-2016,NCD_DIABTS,204.3
-2017,NCD_DIABTS,196.8
-2018,NCD_DIABTS,194.2
-2019,NCD_DIABTS,219.0
-2020,NCD_DIABTS,176.6
-2021,NCD_DIABTS,185.0
-2022,NCD_DIABTS,196.4
-2023,NCD_DIABTS,212.4
-2024,NCD_DIABTS,195.4
-2010,NCD_CRESPD,14.3
-2011,NCD_CRESPD,9.9
-2012,NCD_CRESPD,10.0
-2013,NCD_CRESPD,11.2
-2014,NCD_CRESPD,12.7
-2015,NCD_CRESPD,9.6
-2016,NCD_CRESPD,9.1
-2017,NCD_CRESPD,8.9
-2018,NCD_CRESPD,11.3
-2019,NCD_CRESPD,10.9
-2020,NCD_CRESPD,9.7
-2021,NCD_CRESPD,8.1
-2022,NCD_CRESPD,7.5
-2023,NCD_CRESPD,9.0
-2024,NCD_CRESPD,9.5
+2010,Non-communicable disease: Cardiovascular disease,203.5
+2011,Non-communicable disease: Cardiovascular disease,197.4
+2012,Non-communicable disease: Cardiovascular disease,186.4
+2013,Non-communicable disease: Cardiovascular disease,187.9
+2014,Non-communicable disease: Cardiovascular disease,196.7
+2015,Non-communicable disease: Cardiovascular disease,211.7
+2016,Non-communicable disease: Cardiovascular disease,222.9
+2017,Non-communicable disease: Cardiovascular disease,206.0
+2018,Non-communicable disease: Cardiovascular disease,239.8
+2019,Non-communicable disease: Cardiovascular disease,228.6
+2020,Non-communicable disease: Cardiovascular disease,238.3
+2021,Non-communicable disease: Cardiovascular disease,292.7
+2022,Non-communicable disease: Cardiovascular disease,285.3
+2023,Non-communicable disease: Cardiovascular disease,233.1
+2024,Non-communicable disease: Cardiovascular disease,247.9
+2010,Non-communicable disease: Cancer,100.7
+2011,Non-communicable disease: Cancer,96.3
+2012,Non-communicable disease: Cancer,110.7
+2013,Non-communicable disease: Cancer,119.9
+2014,Non-communicable disease: Cancer,112.2
+2015,Non-communicable disease: Cancer,122.3
+2016,Non-communicable disease: Cancer,118.2
+2017,Non-communicable disease: Cancer,130.9
+2018,Non-communicable disease: Cancer,119.7
+2019,Non-communicable disease: Cancer,129.2
+2020,Non-communicable disease: Cancer,129.6
+2021,Non-communicable disease: Cancer,122.6
+2022,Non-communicable disease: Cancer,126.4
+2023,Non-communicable disease: Cancer,124.3
+2024,Non-communicable disease: Cancer,130.5
+2010,Non-communicable disease: Diabetes,187.0
+2011,Non-communicable disease: Diabetes,201.3
+2012,Non-communicable disease: Diabetes,211.8
+2013,Non-communicable disease: Diabetes,188.5
+2014,Non-communicable disease: Diabetes,207.5
+2015,Non-communicable disease: Diabetes,200.5
+2016,Non-communicable disease: Diabetes,204.3
+2017,Non-communicable disease: Diabetes,196.8
+2018,Non-communicable disease: Diabetes,194.2
+2019,Non-communicable disease: Diabetes,219.0
+2020,Non-communicable disease: Diabetes,176.6
+2021,Non-communicable disease: Diabetes,185.0
+2022,Non-communicable disease: Diabetes,196.4
+2023,Non-communicable disease: Diabetes,212.4
+2024,Non-communicable disease: Diabetes,195.4
+2010,Non-communicable disease: Chronic respiratory disease,14.3
+2011,Non-communicable disease: Chronic respiratory disease,9.9
+2012,Non-communicable disease: Chronic respiratory disease,10.0
+2013,Non-communicable disease: Chronic respiratory disease,11.2
+2014,Non-communicable disease: Chronic respiratory disease,12.7
+2015,Non-communicable disease: Chronic respiratory disease,9.6
+2016,Non-communicable disease: Chronic respiratory disease,9.1
+2017,Non-communicable disease: Chronic respiratory disease,8.9
+2018,Non-communicable disease: Chronic respiratory disease,11.3
+2019,Non-communicable disease: Chronic respiratory disease,10.9
+2020,Non-communicable disease: Chronic respiratory disease,9.7
+2021,Non-communicable disease: Chronic respiratory disease,8.1
+2022,Non-communicable disease: Chronic respiratory disease,7.5
+2023,Non-communicable disease: Chronic respiratory disease,9.0
+2024,Non-communicable disease: Chronic respiratory disease,9.5

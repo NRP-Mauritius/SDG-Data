@@ -20,12 +20,12 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Y15T24",
-                "Y_GE15",
+                "15 to 24 years old",
+                "15 years old and over",
                 ""
               ]
             },
-            "title": "AGE"
+            "title": "Age"
           },
           {
             "name": "Value",
